@@ -1,3 +1,5 @@
+> 😧 **All due *March 3rd*!!!** 😧
+
 # Game Design Challenge
 * Julius (possibly)
 * Ria
@@ -9,10 +11,18 @@
 * Kyle
 * Julius
 * Peilin
+* Ry
 
 # FIRST Innovation Challenge presented by Qualcomm
 * Max
 * Ria
+
+# Other things
+* Safety Video [Jan 14]: ***maybe???***
+  * Peilin
+  * Ria
+* Advertisement video:
+  * *[TBD]*
 
 # FIRST Chesapeake Unofficial Competitions
 *Worry about later...*
