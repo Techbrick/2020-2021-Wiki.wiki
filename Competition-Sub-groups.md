@@ -4,6 +4,7 @@
 * Julius (possibly)
 * Ria
 * Kyle
+* Peilin
 
 # INFINITE RECHARGE at Home (Kind of working towards unofficial competition)
 * Ian
