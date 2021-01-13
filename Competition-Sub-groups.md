@@ -12,10 +12,12 @@
 * Julius
 * Peilin
 * Ry
+* Peidong
 
 # FIRST Innovation Challenge presented by Qualcomm
 * Max
 * Ria
+* Peidong
 
 # Other things
 * Safety Video [Jan 14]: ***maybe???***
